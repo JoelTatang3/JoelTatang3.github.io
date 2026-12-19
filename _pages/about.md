@@ -42,7 +42,7 @@ Prior to my PhD studies, I completed a structured Master at the [African Institu
 
 2021-2022 [FSMP Scholarship](https://sciencesmaths-paris.fr/en) for Master study, Paris  Dauphine University  
 
-2021-2022 [AIMS Cameroon](https://aims-cameroon.org/) for structured Master study (Very good) 
+2021-2022 [AIMS Cameroon](https://aims-cameroon.org/) for structured Master study  
 
 2018-2020 Best MSc student in Applied Maths, [University of Dschang](https://www.univ-dschang.org/university-of-dschang/)
 
