@@ -16,7 +16,7 @@ description: Events, workshops and conferences I have attended (with talks given
 
 29 June-03 July: Scientific Computing and Differential Equations conference (SciCADE26), The University of Edinburgh, UK 
 
-13-17 July: Ellis Unit summer school on Probabilistic Machine Learning (with poster presentation), Cambridge University, UK 
+13-17 July: Ellis Unit summer school on Probabilistic Machine Learning, Cambridge University, UK 
 
 
 # 2025
