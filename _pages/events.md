@@ -23,7 +23,7 @@ description: Events, workshops and conferences I have attended (with talks given
 
 09-13 Dec: Advances on MCMC Methods (with poster presentation) at Eurandom, TU Eindhoven, The Netherlands 
 
-07-11 July: Summer School on Sampling High Dimensional Probability Distributions with Applications to Statistics and Molecular Dynamics, Birmingham University, UK 
+07-11 July: Summer School on Sampling from High Dimensional Probability Distributions with Applications to Statistics and Molecular Dynamics, Birmingham University, UK 
 
 17-20 June: Summer School on Numerical Analysis of PDEs (NPDEs), Optimization and Uncertainty Quantification, The University of Edinburgh, UK 
 
