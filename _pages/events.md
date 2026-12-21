@@ -54,6 +54,7 @@ description: Events, workshops and conferences I have attended (with talks given
 09 Feb: Gave an oral presentation at the student Mathematics of Information and Data Science (MINDS) seminar, Heriot Watt University, Edinburgh, UK 
 
 # 2023 
+July 23: Oral presentation for MAC-MIGS first year extended project, The Bayes Centre, Edinburgh, UK 
 
 # 2022 
 
