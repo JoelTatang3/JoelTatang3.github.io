@@ -43,15 +43,15 @@ description: Events, workshops and conferences I have attended (with talks given
 
 17-19 June: UK Research Network in Stochastics Conference, Heriot Watt University, UK 
 
-03-07 June: New directions for Stochastic Differential Equations and Machine Learning Workshop, International Centre for Mathematical Sciences, UK 
+03-07 June: New directions for Stochastic Differential Equations and Machine Learning Workshop, International Centre for Mathematical Sciences, Edinburgh, UK 
 
-06-10 May: Summer School on Bayesian Filtering: fundamental theory and numerical methods, International Centre for Mathematical Sciences, UK
+06-10 May: Summer School on Bayesian Filtering, fundamental theory and numerical methods, International Centre for Mathematical Sciences, Edinburgh, UK
 
 01-03 May: MAC-MIGS Amsterdam/Utrecht workshop on scientific computation, statistics and PDEs, The Bayes Centre, Edinburgh, UK
 
-11-12 April: Workshop on Numerical Analysis in the Era of Data Sciences, International Centre for Mathematical Sciences, UK 
+11-12 April: Workshop on Numerical Analysis in the Era of Data Sciences, International Centre for Mathematical Sciences, Edinburgh, UK 
 
-09 Feb: Gave an oral presentation at the student Mathematics of Information and Data Science (MINDS) seminar, Heriot Watt University, UK 
+09 Feb: Gave an oral presentation at the student Mathematics of Information and Data Science (MINDS) seminar, Heriot Watt University, Edinburgh, UK 
 
 # 2023 
 
