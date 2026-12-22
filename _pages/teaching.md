@@ -54,7 +54,7 @@ nav_order: 6
 
 - 2021-2022 Offering private courses to High school and University students in Paris working with [Completude](https://www.completude.com/). 
 
-## Secondary school teacher 
+## Secondary and High school teacher, Trainer 
 
 - 2018-2021
 
