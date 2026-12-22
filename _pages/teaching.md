@@ -47,7 +47,7 @@ nav_order: 6
 
 - 2021-2022 
 
-<span style="font-size: 20px;">Probability</span>, undergraduate (Level 2) 
+<span style="font-size: 20px;">Probability and Random variables</span>, undergraduate (Level 2) 
 
 
 ## Private tutor with Completude
