@@ -51,5 +51,5 @@ Prior to my PhD studies, I completed a structured Master at the [African Institu
 2015-2020 [Cameroon Presidential Grant](https://www.minesup.gov.cm/index.php/2022/10/13/) for Academic Excellence (X5) 
 
 ## Current and future research interests 
-Sampling Algorithms, Computational Statistics, MCMC, Probability, Stochastic Optimisation, PDMP, Probabilistic Machine Learning, Inverse problems, Mathematical Epidemiology. 
+Sampling Algorithms, Computational Statistics, MCMC, Probability, Stochastic Optimization, PDMP, Probabilistic Machine Learning, Inverse problems, Mathematical Epidemiology. 
  
