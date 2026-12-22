@@ -52,7 +52,7 @@ nav_order: 6
 
 ## Private tutor with Completude
 
-- 2021-2022 Offering private courses to Secondary school students in Paris working with [Completude](https://www.completude.com/). 
+- 2021-2022 Offering private courses to High school and University students in Paris working with [Completude](https://www.completude.com/). 
 
 ## Secondary school teacher 
 
